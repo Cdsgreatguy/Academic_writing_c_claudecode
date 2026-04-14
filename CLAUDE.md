@@ -1,9 +1,13 @@
 # Academic Paper Writing Project (v0.4.0)
 
 ## Research Configuration
-**Topic:** [INSERT YOUR SPECIFIC RESEARCH TOPIC]
-**Target Journal:** [INSERT TARGET JOURNAL]
-**Study Design:** [RCT / Cohort / Case-Control / Case Series / Meta-analysis / etc.]
+**Topic:** 인공지능 기본법 시행과 한국형 AI 거버넌스 체계 구축 방안: 주요국 비교 분석을 중심으로
+**Target Journal:** 기술혁신연구 (한국기술혁신학회지, ISSN 1598-6543)
+**Study Design:** 비교 정책 분석 (Comparative Policy Analysis) + 문헌 연구
+**Language:** 한국어 (국문) / 영문 초록 병기
+**Keywords (국문):** 인공지능 거버넌스, AI 기본법, 위험 기반 규제, 비교 정책 분석, 기술혁신정책
+**Keywords (영문):** AI governance, AI Basic Act, risk-based regulation, comparative policy analysis, technology innovation policy
+**Status:** Phase 3 (Draft) — 2026-04-14 시작
 
 > ⚠️ Update this section for each new paper project
 

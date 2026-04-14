@@ -1,22 +1,24 @@
-# Table 1. Baseline Characteristics
+# 표 1. 주요국 AI 거버넌스 체계 개요 비교
 
 <!--
-- Data source: results/table1_demographics.csv
-- Continuous variables: mean ± SD (normal) or median [IQR] (non-normal)
-- Categorical variables: n (%)
-- Define all abbreviations in footnotes
-- Indicate statistical tests in footnotes
+- 본 표는 비교 정책 분석 결과를 요약한 것임
+- 분석 차원: 규제 접근법, 위험 관리, 거버넌스 기구, 국제 정합성
+- 출처: knowledge/evidence.md 등록 자료 참조
 -->
 
-| Variable | Group A (n=XX) | Group B (n=XX) | p-value |
-|----------|----------------|----------------|---------|
-| **Demographics** | | | |
-| Age, years | | | |
-| Sex, male | | | |
-| BMI, kg/m² | | | |
-| **Clinical Features** | | | |
-| | | | |
+**표 1. 주요국 AI 거버넌스 체계 개요 비교**
 
-Data presented as mean ± SD, median [IQR], or n (%).
-*Student's t-test; †Mann-Whitney U test; ‡Chi-square test; §Fisher's exact test
-Abbreviations:
+| 구분 | 유럽연합(EU) | 미국 | 중국 | 한국 |
+|------|------------|------|------|------|
+| **핵심 법령·정책** | EU AI Act (Regulation (EU) 2024/1689) | EO 14110 (2023, 폐기) → EO on AI Leadership (2025) | 알고리즘 추천 규정(2022), 생성형 AI 관리 방법(2023) | 인공지능 기본법 (법률 제20934호, 2026.1 시행) |
+| **법적 형식** | EU 직접 적용 규정 (경성법) | 행정명령 (연성법·한시적) | 국가 행정규정 (경성법) | 국내 기본법 (경성법·원칙 선언 중심) |
+| **규제 철학** | 인간 중심·기본권 보호, 신뢰 가능한 AI | 혁신 우선, 시장 자율, 미국 리더십 | 국가 안보·사회 안정, 당의 지도 | 진흥 중심, 혁신·신뢰 균형 지향 |
+| **규제 방식** | 위험 기반 의무 규제 (사전) | 자율 규제·섹터별 규제 (사후 중심) | 사전 신고·허가 방식 | 원칙 선언 + 하위법령 위임 |
+| **규제 범위** | AI 시스템 전반 (포괄적) | 섹터별·기술별 분산 | 특정 기술·서비스 유형 | AI 전반 (기본법, 구체성 미흡) |
+| **핵심 거버넌스 기구** | AI Office, 국가감독청(27개국), AI Board | NIST, OSTP, 섹터별 규제 기관 | 국가인터넷정보판공실(CAC), MIIT | 국가인공지능위원회, AI 안전연구소 |
+| **집행 수단** | 과징금 (최대 매출액 7%), 시장 퇴출 | 제한적 (부문별 규제 기관 권한) | 행정 처분, 서비스 차단 | 미비 (시행령 위임) |
+| **발효·적용 시기** | 2024.8 발효, 2026.8 고위험 전면 적용 | 상시 (정책 지속성 불안정) | 단계별 시행 중 | 2026.1.22 시행 |
+
+*주: EU = 유럽연합; EO = Executive Order(행정명령); NIST = 미국 국립표준기술연구소; OSTP = 백악관 과학기술정책실; CAC = 국가인터넷정보판공실; MIIT = 공업정보화부*
+
+*출처: 저자 작성 (EU AI Act, 2024; The White House, 2023, 2025; 국가인터넷정보판공실, 2023; 대한민국, 2025 기반)*
